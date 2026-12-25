@@ -309,6 +309,14 @@ footer b{color:var(--text)}
   <p class="lead">Yes. We will teach it with real weather from <b>10 US cities</b>, every day in 2024 and 2025. Those cities and those days are the data.</p>
   <p class="lead">You do not tell it how much rain fell. You give it the other weather for that day, like the temperature, humidity, and clouds. It says rainy or not.</p>
   <p class="info">On the last step you can type in a day's weather yourself. The computer will say if that day was rainy.</p>
+  <div class="card" id="rainy-day">
+    <h3>Can a machine learning model predict a rainy day?</h3>
+    <p>It can make a guess. In this lab, the model studies past weather and then says rainy or dry for a day. That is a guess from the other weather on that day. It is not a sure answer, and it is not a forecast for tomorrow.</p>
+    <p>The days are real weather from 10 US cities, every day in 2024 and 2025: Seattle, Washington; Los Angeles, California; Phoenix, Arizona; Denver, Colorado; Dallas, Texas; Chicago, Illinois; Grand Rapids, Michigan; Miami, Florida; New York City, New York; and Boston, Massachusetts. One row is one city on one day. A day counts as rainy if Rain + snow is 0.04 inches or more. Less than that is a dry day.</p>
+    <p><b>What it can do.</b> It can learn from some of those days. It never gets to see Rain + snow, because that number is the answer. It gets the other weather, like the temperature, humidity, and clouds. City and Date are left out, so it has to use the weather. Then it says rainy or dry. On Step 5 you check that guess on hidden days the model never studied. Some guesses match what really happened. Some do not.</p>
+    <p><b>What it cannot do.</b> It misses some rainy days, and it gives some false alarms. A test score is how often it was right on those hidden days. That score is not the chance of rain tomorrow. Loading one real day checks one past day. If you type your own numbers, there is no real day to check them against. This lab only uses these 10 cities in 2024 and 2025. It does not show that the same guess works for another place or another year. The page calls this a learning tool, not a forecast.</p>
+    <p><b>A person should check the guess.</b> Load a real day and see if the model's answer matches what really happened. Do not treat the guess as the weather for that day.</p>
+  </div>
   <div class="card">
     <h3>The days we use</h3>
     <p class="info">All 10 cities are already selected. Pick a smaller area only if you want fewer cities.</p>
